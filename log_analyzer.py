@@ -1,0 +1,24 @@
+from log_entry import LogEntry
+
+class LogAnalyzer:
+    def __init__(self, fln):
+        self.filename = fln
+        self.logs = []
+        def parse_line(l):
+            l = l.strip()
+            parts = l.split("|")
+            timestamp_ = parts[0].strip()
+            level_ = parts[1].strip()
+            msg_ = parts[2].strip()
+            return timestamp_, level_, msg_
+
+
+        with open(self.filename, mode="r") as f:
+            for line in f:
+                timestamp, level, msg = parse_line(line)
+
+                entry= LogEntry(timestamp, level, msg)
+
+                self.logs.append(entry)
+
+
