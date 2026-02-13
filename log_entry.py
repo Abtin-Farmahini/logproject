@@ -1,7 +1,7 @@
 import re
 
 class LogEntry:
-    def __init__(self, ts, lv, msg):
+    def __init__(self, ts, lv, msg:str):
         if not re.match(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}", ts):
             raise ValueError("Timestamp must be zero-padded and in YYYY-MM-DD HH:MM:SS format")
         self.timestamp = ts

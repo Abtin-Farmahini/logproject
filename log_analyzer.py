@@ -1,5 +1,6 @@
 from log_entry import LogEntry
 from list_modifier import lm
+from collections import Counter
 
 class LogAnalyzer:
     def __init__(self, fln):
@@ -27,7 +28,12 @@ class LogAnalyzer:
     def count_by_level(self):
         lvs = lm.ListModifier([log.level for log in self.logs])
         return lvs.count_elements()
+    def most_common_word(self):
+        log_words = [log.msg.split(" ") for log in self.logs]
+        log_words_c = Counter(log_words)
+        return log_words_c.most_common()
     
+
 
 
 
