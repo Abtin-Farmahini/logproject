@@ -36,7 +36,8 @@ class LogAnalyzer:
         for log in self.logs:
             if keyword in log.msg:
                 yield log
-    
+    def sort_logs(self):
+        return sorted(self.logs)
 
 
 
