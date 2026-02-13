@@ -29,7 +29,9 @@ class LogAnalyzer:
         lvs = lm.ListModifier([log.level for log in self.logs])
         return lvs.count_elements()
     def most_common_word(self):
-        log_words = [log.msg.split(" ") for log in self.logs]
+        log_words = []
+        for log in self.logs:
+            log_words.extend(log.msg.split())
         log_words_c = Counter(log_words)
         return log_words_c.most_common()
     def search(self, keyword):
