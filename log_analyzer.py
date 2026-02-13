@@ -1,4 +1,5 @@
 from log_entry import LogEntry
+from list_modifier import lm
 
 class LogAnalyzer:
     def __init__(self, fln):
@@ -23,7 +24,11 @@ class LogAnalyzer:
     def get_by_level(self, level):
         result = [log for log in self.logs if log.level == level]
         return result
+    def count_by_level(self):
+        lvs = lm.ListModifier([log.level for log in self.logs])
+        return lvs.count_elements()
     
+
 
 
 
