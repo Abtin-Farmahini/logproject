@@ -20,5 +20,11 @@ class LogAnalyzer:
                 entry= LogEntry(timestamp, level, msg)
 
                 self.logs.append(entry)
+    def get_by_level(self, level):
+        result = [log for log in self.logs if log.level == level]
+        return result
+    
+
+
 
 
