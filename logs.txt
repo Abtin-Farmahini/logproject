@@ -1,0 +1,5 @@
+2026-02-10 10:15:32 | INFO | User logged in
+2026-02-10 10:16:01 | ERROR | Database connection failed
+2026-02-10 10:17:45 | WARNING | Disk space low
+2026-02-10 10:18:02 | INFO | User logged out
+2026-02-10 10:19:12 | ERROR | Timeout occurred
