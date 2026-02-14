@@ -13,8 +13,8 @@ for log in analyzer.logs:
     print(log.timestamp, log.level, log.msg)
 
 # 4️⃣ Search for a keyword
-print("\nSearch for 'Error':")
-for log in analyzer.search("Error"):
+print("\nSearch for 'User':")
+for log in analyzer.search("User"):
     print(log.timestamp, log.level, log.msg)
 
 # 5️⃣ Count logs by level

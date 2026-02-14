@@ -35,9 +35,9 @@ class LogAnalyzer:
         log_words_c = Counter(log_words)
         return log_words_c.most_common()
     def search(self, keyword:str):
-#        keyword = keyword.lower()
+        keyword = keyword.lower()
         for log in self.logs:
-            if keyword in log.msg:
+            if keyword in log.msg.lower():
                 yield log
     def sort_logs(self):
         return sorted(self.logs)
