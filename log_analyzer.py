@@ -26,9 +26,11 @@ class LogAnalyzer:
     def get_by_level(self, level):
         result = [log for log in self.logs if log.level == level]
         return result
+    @time_of_execution
     def count_by_level(self):
         lvs = lm.ListModifier([log.level for log in self.logs])
         return lvs.count_elements()
+    @time_of_execution
     def most_common_word(self):
         log_words = []
         for log in self.logs:
