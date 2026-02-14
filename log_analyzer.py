@@ -1,6 +1,7 @@
 from log_entry import LogEntry
 from list_modifier import lm
 from collections import Counter
+from timing_decorator import time_of_execution
 
 class LogAnalyzer:
     def __init__(self, fln):
