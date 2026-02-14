@@ -5,7 +5,7 @@ from log_analyzer import LogAnalyzer
 analyzer = LogAnalyzer("logs.txt")
 
 # 2️⃣ Sort logs by timestamp
-analyzer.sort_logs()
+print(analyzer.sort_logs())
 
 # 3️⃣ Print all logs to check sorting
 print("All logs sorted:")
@@ -13,8 +13,8 @@ for log in analyzer.logs:
     print(log.timestamp, log.level, log.msg)
 
 # 4️⃣ Search for a keyword
-print("\nSearch for 'error':")
-for log in analyzer.search("error"):
+print("\nSearch for 'Error':")
+for log in analyzer.search("Error"):
     print(log.timestamp, log.level, log.msg)
 
 # 5️⃣ Count logs by level
